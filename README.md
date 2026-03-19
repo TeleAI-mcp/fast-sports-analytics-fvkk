@@ -1,2 +1,3 @@
-# fast-sports-analytics-fvkk
-Automated issue comment bot repository
+# Fast Sports Analytics Fvkk
+
+Automated issue comment bot repository.
